@@ -1,0 +1,37 @@
+model: Llama-3.2-1B-Instruct-Q4_K_L
+max_steps: 12
+timeout: 90
+truncate: 6000
+workdir: /home/ximbi/devopshub/agent-supaterm/BESTPROJJ/FIXAGENT
+base_url: http://127.0.0.1:8080
+api_timeout: 600
+auto_start: true
+server_start_timeout: 45
+post_start_delay: 10
+llama_binary: /home/ximbi/MODELOSIA/llama.cpp/build/bin/llama-server
+llama_args:
+  - -m
+  - /home/ximbi/MODELOSIA/models/LlamaModel/Llama-3.2-1B-Instruct-Q4_K_L.gguf
+  - -t
+  - "10"
+  - -c
+  - "4096"
+  - -b
+  - "512"
+  - -ngl
+  - "0"
+  - --temp
+  - "0.2"
+  - --top_k
+  - "80"
+  - --top_p
+  - "0.9"
+  - --repeat_penalty
+  - "1.05"
+  - --mirostat
+  - "0"
+  - --port
+  - "8080"
+  - --host
+  - "0.0.0.0"
+  - --jinja

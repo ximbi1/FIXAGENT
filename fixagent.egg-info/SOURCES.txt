@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+fixagent/__init__.py
+fixagent/agent.py
+fixagent/cli.py
+fixagent/config.py
+fixagent/server.py
+fixagent/tools.py
+fixagent.egg-info/PKG-INFO
+fixagent.egg-info/SOURCES.txt
+fixagent.egg-info/dependency_links.txt
+fixagent.egg-info/entry_points.txt
+fixagent.egg-info/requires.txt
+fixagent.egg-info/top_level.txt

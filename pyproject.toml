@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixagent"
+version = "0.1.0"
+description = "Agente CLI que usa modelos de OpenAI para inspeccionar y resolver tareas locales"
+authors = [{name = "FIXAGENT", email = "asmes0asmes@gmail.com"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.26.0",
+    "typer>=0.12.3",
+    "rich>=13.7.0",
+    "pyyaml>=6.0.1"
+]
+
+[project.scripts]
+fixagent = "fixagent.cli:main"
